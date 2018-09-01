@@ -1,5 +1,3 @@
-### FreeCAD BIM development news - april 2017
-
 ![image](http://yorik.uncreated.net/images/2017/devnews042017-4.jpg)
 
 This is a short report of what I've been doing this month regarding the development of the [Arch Workbench](https://www.freecadweb.org/wiki/Arch_Module) of [FreeCAD](http://www.freecadweb.org).
