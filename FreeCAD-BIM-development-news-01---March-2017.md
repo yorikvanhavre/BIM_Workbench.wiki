@@ -64,9 +64,7 @@ So this week I [coded an exporter] for it, which now lives in the Web workbench 
 
 The exporter offers your several formats to export to, the one that works best for BIM models is the OBJ + MTL, because it will carry better materials info, but there is one mode that is particularly interesting which is the .iv (OpenInventor) mode, that literally sends to SketchFab a copy of the 3D view of FreeCAD, which gives very nice results:
 
-<div class="sketchfab-embed-wrapper">
-    <iframe width="800" height="540" src="https://sketchfab.com/models/25cfcc0eaea24e3394ba76c1929d31ca/embed" frameborder="0" allowvr allowfullscreen mozallowfullscreen="true" webkitallowfullscreen="true" onmousewheel=""></iframe>
-</div>
+https://sketchfab.com/models/25cfcc0eaea24e3394ba76c1929d31ca
 
 So this could become a very good way to showcase your FreeCAD models to people who don't have FreeCAD.
 
