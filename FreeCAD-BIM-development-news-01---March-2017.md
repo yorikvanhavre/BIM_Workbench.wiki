@@ -1,5 +1,3 @@
-# FreeCAD BIM development news - March 2017
-
 ![](https://yorik.uncreated.net/images/2017/freecad0320171.jpg)
 
 I'll start adding a date to these "Arch development news", it will be easy to look back and motivate me to write them more regularly. A monthly report seems good I think, no?
