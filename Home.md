@@ -1,1 +1,3 @@
 This wiki contains all the FreeCAD BIM development news articles I've been publishing on my [blog](https://yorik.uncreated.net/guestblog.php). The help pages of the BIM workbench are not hosted here but on the FreeCAD wiki, at https://www.freecadweb.org/wiki/BIM_Workbench
+
+The BIM workbench can easily be installed from within your FreeCAD installation (0.17 and above), via the addons manager, that you can find under menu Tools -> Addons Manager.
