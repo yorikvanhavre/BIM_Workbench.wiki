@@ -18,7 +18,7 @@ This release will not bring a very big amount of new features, but rather be ded
 
 Another reason to make this release is that we have big things coming in. The new [Assembly3 workbench](https://forum.freecadweb.org/viewtopic.php?f=20&t=25712) is close to completion, but it represents a big change to the FreeCAD code, and introduces a lot of new bugs. However, while it is not merged into the main FreeCAD code, very few people actually test it, and therefore bugs are slow to get spotted. And the Assembly3 code is so huge that it has become very difficult to assess and split into more easily manageable parts. So we are pondering if it would not be best to merge it and let the bugs happen, and fix them as they come. In any case, for that, we need to have an official release just before, so people can stay with a stable version until things calm down.
 
-By the way, if you haven't seen it, we now also have a third way to makes assemblies in FreeCAD, with a new plugin workbench called [A2Plus](https://forum.freecadweb.org/viewtopic.php?f=20&t=29207) which is now an official FreeCAD add-on](https://github.com/kbwbe/A2plus) that can be installed via the Addons Manager. So now we are starting to have a whole family of solutions to deal with assemblies in FreeCAD. Choose what suits you best!
+By the way, if you haven't seen it, we now also have a third way to makes assemblies in FreeCAD, with a new plugin workbench called [a2Plus](https://forum.freecadweb.org/viewtopic.php?f=20&t=29207) which is now an official FreeCAD add-on](https://github.com/kbwbe/A2plus) that can be installed via the Addons Manager. So now we are starting to have a whole family of solutions to deal with assemblies in FreeCAD. Choose what suits you best!
 
 ![](https://forum.freecadweb.org/download/file.php?id=69815)
 
@@ -26,7 +26,7 @@ By the way, if you haven't seen it, we now also have a third way to makes assemb
 
 This month's video is about producing 2D drawings from your model, and placing dimensions, hatches and annotations.
 
-<iframe width="800" height="450" src="https://www.youtube.com/embed/xKFksPdCBoM" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+https://www.youtube.com/embed/xKFksPdCBoM
 
 ### Google Summer of Code Mentors Meeting
 
