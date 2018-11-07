@@ -14,7 +14,7 @@ I have several threads to explore there, one being of course TechDraw, where we 
 
 This month the video is a generic tutorial that shows how to get started with BIM modelling in FreeCAD:
 
-https://www.youtube.com/Jc12_G5DFF0
+https://www.youtube.com/watch?v=Jc12_G5DFF0
 
 ### BIM workbench documentation
 
