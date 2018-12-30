@@ -1,5 +1,3 @@
-### FreeCAD BIM development news - December 2018
-
 ![generic screenshot of FreeCAD](https://yorik.uncreated.net/images/2018/freecad12001.jpg)
 
 Hi all,
