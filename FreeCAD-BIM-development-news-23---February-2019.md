@@ -80,7 +80,7 @@ I've started to work on my main plan for this year, which is to produce quality 
 
 **Threaded computing of TechDraw views**
 
-The result of this so far is in [this branch], if you fancy having a look, but it's unsatisfying so far and not working at all. The idea was to make TechDraw views not recompute immediately, but in the background, in a separate thread. As TechDraw views are almost always "terminal" objects (only the Page depends on them), and given that they can take a lot of time to calculate, I thought it might be interesting to make them calculate in the background, while you can continue working on other things in FreeCAD. When the computation is ready, the view would get notified and display the new contents.
+The result of this so far is in [this branch](https://github.com/yorikvanhavre/FreeCAD/tree/threaded-techdraw), if you fancy having a look, but it's unsatisfying so far and not working at all. The idea was to make TechDraw views not recompute immediately, but in the background, in a separate thread. As TechDraw views are almost always "terminal" objects (only the Page depends on them), and given that they can take a lot of time to calculate, I thought it might be interesting to make them calculate in the background, while you can continue working on other things in FreeCAD. When the computation is ready, the view would get notified and display the new contents.
 
 However, it turns out working with threads is very complex and delicate. A separate thread must really be thought as a completely self-contained environment. If it uses functionality implemented outside of itself, this functionality will most of the time run on the main thread. So making things multi-threaded really requires a lot of previous thinking and planning, and in the case of FreeCAD there is also a lot that is not in our hands, such as how the [OpenCasCade](https://www.opencascade.com/) kernel works.
 
@@ -88,13 +88,13 @@ To resume, not much progress on this side. I'll keep toying with it, though, but
 
 **SIMVoleon**
 
-[SIMVoleon](https://bitbucket.org/Coin3D/simvoleon) is an extension for Coin3D, out main 3D display engine in FreeCAD, that allows to do volumetric rendering. In other words, it can automatically "fill" meshes being cut. Since Coin3D can generate very fast sections through models, but these sections appear "hollow", so the have little use so far, this could be a very useful addition.
+[SIMVoleon](https://bitbucket.org/Coin3D/simvoleon) is an extension for Coin3D, our main 3D display engine in FreeCAD, that allows to do volumetric rendering. In other words, it can automatically "fill" meshes being cut. Since Coin3D can generate very fast sections through models, but these sections appear "hollow", so the have little use so far, this could be a very useful addition.
 
 I had to make a few changes to be able to compile it with recent Coin versions, which are [in this repo](https://github.com/yorikvanhavre/SIMVoleon). The next step will be to try to build pivy with it (it seems to have support for it already), so we can play with that from Python.
 
 **SVG views generated from Coin**
 
-I've also started playing with generating SVG views directly from the main 3D view of FreeCAD, and this seems so far the most interesting path. It is very fast, produces pretty good results, and if we can make SIMVoleon work with it, might be an excellent solution. There a re many changes required to the SVG-producing system in FreeCAD, to control  things like scale and line types, I'll start working on that as soon as the release is out.
+I've also started playing with generating SVG views directly from the main 3D view of FreeCAD, and this seems so far the most interesting path. It is very fast, produces pretty good results, and if we can make SIMVoleon work with it, might be an excellent solution. There are many changes required to the SVG-producing system in FreeCAD, to control  things like scale and line types, I'll start working on that as soon as the release is out.
 
 ### BIMbots
 
